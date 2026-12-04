@@ -1,0 +1,27 @@
+:root{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#f4f6fb;background:#0b1220}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#1b2c48 0,#0b1220 48%)}
+.app{max-width:850px;margin:auto;min-height:100vh;display:flex;flex-direction:column;padding:0 16px}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263449}
+.brand{display:flex;align-items:center;gap:11px}.logo,.welcome-logo{display:grid;place-items:center;background:linear-gradient(135deg,#62d6c5,#6589ff);color:#071321;font-weight:900}
+.logo{width:42px;height:42px;border-radius:14px;font-size:24px}
+h1{font-size:19px;margin:0}.brand p{margin:2px 0 0;color:#9eacc2;font-size:12px}
+.install{border:1px solid #45617f;background:#17263b;color:#eaf2ff;padding:9px 12px;border-radius:12px}
+.hidden{display:none!important}
+.messages{flex:1;display:flex;flex-direction:column;gap:16px;padding:28px 0 20px;overflow:auto}
+.welcome{margin:auto;text-align:center;max-width:520px;padding:28px 8px}
+.welcome-logo{width:62px;height:62px;border-radius:22px;font-size:32px;margin:0 auto 18px}
+.welcome h2{font-size:25px;margin:0 0 8px}.welcome p{color:#aab7ca;margin:0 0 22px}
+.suggestions{display:flex;flex-wrap:wrap;justify-content:center;gap:9px}
+.suggestions button{background:#142238;color:#dce8f8;border:1px solid #2a405e;padding:11px 13px;border-radius:14px}
+.bubble{max-width:88%;padding:13px 16px;border-radius:18px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.user{align-self:flex-start;background:#24466b;border-bottom-right-radius:5px}
+.assistant{align-self:flex-end;background:#172338;border:1px solid #293b55;border-bottom-left-radius:5px}
+.error{color:#ffb8b8}
+.composer{display:flex;align-items:flex-end;gap:10px;padding:12px;background:#121e30;border:1px solid #2a3b54;border-radius:20px;margin-bottom:8px}
+textarea{flex:1;resize:none;max-height:140px;border:0;outline:0;background:transparent;color:#fff;font:inherit;padding:8px;line-height:1.5}
+textarea::placeholder{color:#8494ab}
+#sendBtn{width:43px;height:43px;border:0;border-radius:14px;background:#72d9c8;color:#071321;font-size:23px;font-weight:800}
+#sendBtn:disabled{opacity:.45}
+.disclaimer{text-align:center;color:#7f8da3;font-size:11px;margin:4px 0 14px}
+@media(min-width:650px){.app{padding:0 24px}.messages{padding-top:42px}.bubble{max-width:75%}}
